@@ -40,8 +40,8 @@ https://github.com/user-attachments/assets/demo-placeholder
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/ak0477/bibuddy.git
-cd bibuddy
+git clone https://github.com/ak0477/BIbuddy.git
+cd BIbuddy
 
 # Install backend
 cd backend && npm install
@@ -118,7 +118,7 @@ Open [http://localhost:5173](http://localhost:5173)
 
 ### Option A: Railway (Recommended)
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/ak0477/bibuddy)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/ak0477/BIbuddy)
 
 1. Click the button above
 2. Add your environment variables
@@ -151,7 +151,7 @@ See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for detailed instructions.
 ## Project Structure
 
 ```
-bibuddy/
+BIbuddy/
 ├── backend/                 # Node.js API server
 │   ├── src/
 │   │   ├── server.ts       # Express entry point
@@ -252,4 +252,4 @@ MIT — do whatever you want with it.
 
 ---
 
-**[Amaan Ali Khan](https://github.com/ak0477)** · [Issues](https://github.com/ak0477/bibuddy/issues)
+**[Amaan Ali Khan](https://github.com/ak0477)** · [Issues](https://github.com/ak0477/BIbuddy/issues)

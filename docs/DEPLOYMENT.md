@@ -8,7 +8,7 @@ Railway is the easiest option — it handles both frontend and backend.
 
 ### One-Click Deploy
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/ak0477/bibuddy)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/ak0477/BIbuddy)
 
 ### Manual Deploy
 
@@ -115,8 +115,8 @@ For complete control or private deployment.
 
 ```bash
 # Clone the repo
-git clone https://github.com/ak0477/bibuddy.git
-cd bibuddy
+git clone https://github.com/ak0477/BIbuddy.git
+cd BIbuddy
 
 # Create .env file
 cp backend/.env.example backend/.env

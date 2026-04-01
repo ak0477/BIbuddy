@@ -14,8 +14,8 @@ Thanks for your interest in contributing! Here's how to get started.
 1. Fork the repo
 2. Clone your fork:
    ```bash
-   git clone https://github.com/ak0477/bibuddy.git
-   cd bibuddy
+   git clone https://github.com/ak0477/BIbuddy.git
+   cd BIbuddy
    ```
 3. Install dependencies:
    ```bash

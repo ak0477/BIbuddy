@@ -12,8 +12,8 @@ This guide walks you through setting up BIbuddy from scratch.
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/ak0477/bibuddy.git
-cd bibuddy
+git clone https://github.com/ak0477/BIbuddy.git
+cd BIbuddy
 ```
 
 ## Step 2: Get a DeepSeek API Key
