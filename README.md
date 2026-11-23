@@ -2,7 +2,7 @@
 
 React + Node app that embeds Power BI reports (Microsoft sign-in), exports chart data from the Power BI JS SDK, and streams natural-language insights from the DeepSeek API.
 
-**Author:** [Amaan Ali Khan](https://github.com/ak0477) · [Repository](https://github.com/ak0477/BIbuddy) · MIT License
+**Author:** [Amaan Ali Khan](https://github.com/amaanalikhan5) · [Repository](https://github.com/amaanalikhan5/BIbuddy) · MIT License
 
 ## Stack
 
@@ -12,13 +12,13 @@ React + Node app that embeds Power BI reports (Microsoft sign-in), exports chart
 ## Prerequisites
 
 - Node.js 18+
-- [DeepSeek](https://platform.deepseek.com) API key (backend)
+- DeepSeek API key (backend)
 - Azure AD app registration as a **single-page application** with a Power BI delegated scope; see [docs/SETUP.md](docs/SETUP.md)
 
 ## Local setup
 
 ```bash
-git clone https://github.com/ak0477/BIbuddy.git
+git clone https://github.com/amaanalikhan5/BIbuddy.git
 cd BIbuddy
 
 cd backend && npm install && cp .env.example .env

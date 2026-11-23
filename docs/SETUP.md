@@ -7,18 +7,18 @@ This guide walks you through setting up BIbuddy from scratch.
 - **Node.js 18+** — [Download](https://nodejs.org/)
 - **Power BI account** — Free tier works for testing
 - **Azure account** — For Azure AD app registration
-- **DeepSeek API key** — [Get one free](https://platform.deepseek.com)
+- **DeepSeek API key**
 
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/ak0477/BIbuddy.git
+git clone https://github.com/amaanalikhan5/BIbuddy.git
 cd BIbuddy
 ```
 
 ## Step 2: Get a DeepSeek API Key
 
-1. Go to [platform.deepseek.com](https://platform.deepseek.com)
+1. Sign in to your DeepSeek developer account
 2. Sign up for a free account
 3. Navigate to API Keys
 4. Create a new key and copy it
@@ -31,7 +31,7 @@ This is the trickiest part. BIbuddy uses Microsoft sign-in so each user can load
 
 ### 3.1 Create the App Registration
 
-1. Go to [Azure Portal](https://portal.azure.com)
+1. Go to Azure Portal
 2. Navigate to **Azure Active Directory** → **App registrations**
 3. Click **New registration**
 4. Fill in:
